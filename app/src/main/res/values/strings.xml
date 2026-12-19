@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MC\'pay</string>
+    <string name="about_and_licences_title">About and licences</string>
+    <string name="about_disclaimer">MC\'pay is an independent app. It is not affiliated with NPCI, any bank, any carrier or Google.</string>
+    <string name="about_credits_fonts">Fonts: Sora (Copyright 2019 The Sora Project Authors) and Instrument Serif (Copyright 2022 The Instrument Serif Project Authors), SIL Open Font License 1.1.</string>
+    <string name="about_credits_icons">Icons: Lucide (ISC License; some icons derived from Feather, MIT, Copyright Cole Bemis).</string>
+    <string name="about_credits_libraries">Libraries (Apache License 2.0): ZXing, AndroidX / Jetpack, Kotlin.</string>
+    <string name="about_full_licences_repo">Full licence texts: github.com/charann-n/MC-Pay in the licenses folder.</string>
+</resources>

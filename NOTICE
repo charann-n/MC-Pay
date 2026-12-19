@@ -1,0 +1,41 @@
+MC'pay
+Copyright 2026 charan deep
+
+MC'pay is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+MC'pay is an independent project. It is not affiliated with, or endorsed by,
+NPCI, any bank, any mobile carrier or Google.
+
+It bundles or uses the following third-party fonts, icons and libraries.
+The full licence texts are in the licenses/ folder.
+
+---------------------------------------------------------------------------
+FONTS (bundled in the app) - SIL Open Font License 1.1
+---------------------------------------------------------------------------
+Sora
+  Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)
+  Licence text: licenses/OFL-Sora.txt
+
+Instrument Serif
+  Copyright 2022 The Instrument Serif Project Authors
+  (https://github.com/Instrument/instrument-serif)
+  Licence text: licenses/OFL-InstrumentSerif.txt
+
+---------------------------------------------------------------------------
+ICONS (bundled in the app) - ISC License
+---------------------------------------------------------------------------
+Lucide (https://lucide.dev)
+  Copyright Lucide Contributors. Some Lucide icons are derived from Feather
+  (https://github.com/feathericons/feather), Copyright Cole Bemis, MIT License.
+  Licence text: licenses/LICENSE-Lucide.txt
+
+---------------------------------------------------------------------------
+LIBRARIES - Apache License 2.0 (licenses/Apache-2.0.txt)
+---------------------------------------------------------------------------
+ZXing ("Zebra Crossing") core, Copyright (C) 2008-2024 ZXing authors
+  https://github.com/zxing/zxing
+AndroidX and Jetpack libraries (Compose, Activity, Lifecycle, Navigation,
+  Room, DataStore, CameraX, Core), Copyright The Android Open Source Project
+Kotlin standard library, Copyright JetBrains s.r.o. and Kotlin contributors
+
+Test-only (not shipped in the app): JUnit 4 (Eclipse Public License 1.0).

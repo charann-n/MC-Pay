@@ -1,0 +1,35 @@
+# Build output and IDE
+*.iml
+.gradle/
+.idea/
+.kotlin/
+build/
+app/build/
+/captures
+.externalNativeBuild
+.cxx
+.DS_Store
+
+# Secrets and signing (never commit)
+local.properties
+*.jks
+*.keystore
+*.p12
+keystore.properties
+mc keys/
+
+# Release files (APKs go on GitHub Releases, not in the repo)
+release/
+*.apk
+*.aab
+*.idsig
+build_output.txt
+
+# Private design files and project notes
+design/
+desgin/
+MC_PAY_*.md
+PHASE3_SPEC.md
+UI_REDESIGN_SPEC.md
+PROJECT_NOTES.md
+*.zip
