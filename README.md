@@ -1,7 +1,7 @@
 # MC'pay
 
 **Pay with UPI on your Android phone without mobile data.**
-MC'pay uses your bank's own offline UPI channels, the UPI 123PAY voice (IVR) service and the `*99#` USSD service, and wraps them in a simple, modern app. It has no internet permission and no servers. Nothing leaves your phone except the normal phone calls your carrier already carries.
+MC'pay uses your bank's own offline UPI channels, the UPI 123PAY voice (IVR) service and the USSD service, and wraps them in a simple, modern app. It has no internet permission and no servers. Nothing leaves your phone except the normal phone calls your carrier already carries.
 
 > **Unofficial project.** MC'pay is an independent open-source app. It is not made, endorsed or approved by NPCI, any bank, any carrier or Google. It is not a bank and it never handles your money. Your bank processes every payment.
 
