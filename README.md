@@ -17,7 +17,7 @@ MC'pay uses your bank's own offline UPI channels, the UPI 123PAY voice (IVR) ser
 
 - Pay to a **contact**, a **mobile number**, or by **scanning a UPI QR code**
 - **My QR**: show your own UPI QR code so others can pay you
-- Two offline payment routes: **IVR (123PAY voice call)** and **USSD (`*99#`)**
+- Two offline payment routes: **IVR (123PAY voice call)** and **USSD **
 - A short on-screen guide over the call screen, so you know what to press
 - **Cancel payment** button during an IVR call
 - Payment **history**, search and favourites, all stored only on your phone
@@ -31,7 +31,7 @@ MC'pay uses your bank's own offline UPI channels, the UPI 123PAY voice (IVR) ser
 | Route | What the app does | What you do |
 |---|---|---|
 | **IVR (123PAY)** | Saves the payment as *pending*, then opens a call to the 123PAY number with the payee and amount pre-filled | Stay on the line. After that call ends your bank calls you back: press the key it asks for, then enter your UPI PIN |
-| **USSD (`*99#`)** | Saves the payment as *pending*, then dials the `*99#` code with the details pre-filled | Enter your UPI PIN in the USSD box |
+| **USSD ** | Saves the payment as *pending*, then dials the `ussd` code with the details pre-filled | Enter your UPI PIN in the USSD box |
 
 Your **UPI PIN is only ever typed into the phone call or the USSD box, never into MC'pay.** When you return, the app asks whether the payment succeeded and records your answer. MC'pay never retries a payment on its own.
 
@@ -39,7 +39,7 @@ Your **UPI PIN is only ever typed into the phone call or the USSD box, never int
 
 - Android 10 (API 29) or newer
 - A phone with a SIM that can place calls (not a Wi-Fi-only tablet)
-- A bank account with UPI that supports 123PAY and/or `*99#`
+- A bank account with UPI that supports 123PAY and/or `ussd GSM`
 - The mobile number linked to your bank account must be on the same SIM
 
 ## Install
@@ -71,9 +71,9 @@ There is **no internet, SMS or location permission.**
 
 ## Supported banks and carriers
 
-- **Jio:** USSD (`*99#`) is not supported on this carrier, so the USSD route is blocked. The IVR route works.
+- **Jio:** USSD is not supported on this carrier, so the USSD route is blocked. The IVR route works.
 - **Airtel, Vi, BSNL, MTNL:** both routes are available.
-- Developed and tested mainly with **Bank of Baroda on Airtel**. Other banks and carriers are **untested**, so results may differ. Reports are welcome.
+- Developed and tested mainly with **Bank of Baroda on Airtel** and few other . Other banks and carriers are **untested**, so results may differ. Reports are welcome.
 - If your bank is not in the list, choose "My bank isn't listed" and type its name.
 
 ## Limits and safety
