@@ -19,7 +19,7 @@ Include what you found, steps to reproduce, the app version, your Android versio
 
 ## What to expect
 
-This is a volunteer project. I aim to reply within about 7 days, confirm the issue, and fix serious problems as soon as I can. I will credit you in the release notes if you wish.
+This is a volunteer project. I aim to reply within about 1-3 days, confirm the issue, and fix serious problems as soon as I can. I will credit you in the release notes if you wish.
 
 ## Things that matter most for this app
 
