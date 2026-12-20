@@ -31,7 +31,7 @@ MC'pay uses your bank's own offline UPI channels, the UPI 123PAY voice (IVR) ser
 | Route | What the app does | What you do |
 |---|---|---|
 | **IVR (123PAY)** | Saves the payment as *pending*, then opens a call to the 123PAY number with the payee and amount pre-filled | Stay on the line. After that call ends your bank calls you back: press the key it asks for, then enter your UPI PIN |
-| **USSD ** | Saves the payment as *pending*, then dials the `ussd` code with the details pre-filled | Enter your UPI PIN in the USSD box |
+| **USSD** | Saves the payment as *pending*, then dials the `ussd` code with the details pre-filled | Enter your UPI PIN in the USSD box |
 
 Your **UPI PIN is only ever typed into the phone call or the USSD box, never into MC'pay.** When you return, the app asks whether the payment succeeded and records your answer. MC'pay never retries a payment on its own.
 
