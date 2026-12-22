@@ -5,13 +5,12 @@ MC'pay uses your bank's own offline UPI channels, the UPI 123PAY voice (IVR) ser
 
 > **Unofficial project.** MC'pay is an independent open-source app. It is not made, endorsed or approved by NPCI, any bank, any carrier or Google. It is not a bank and it never handles your money. Your bank processes every payment.
 
-<!-- Add 3 to 5 screenshots to docs/screenshots/ and uncomment:
 <p>
-  <img src="docs/screenshots/home.png" width="220" alt="Home">
-  <img src="docs/screenshots/pay.png" width="220" alt="Pay">
-  <img src="docs/screenshots/history.png" width="220" alt="History">
+  <img src="docs/screenshots/home.png" width="200" alt="Home">
+  <img src="docs/screenshots/pay.png" width="200" alt="Pay to a number">
+  <img src="docs/screenshots/payment-confirmation.png" width="200" alt="Confirm payment">
+  <img src="docs/screenshots/history.png" width="200" alt="History">
 </p>
--->
 
 ## Features
 
