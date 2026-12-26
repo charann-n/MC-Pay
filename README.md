@@ -1,5 +1,5 @@
 # MC'pay
-https://mc.pay-beyond.workers.dev/
+
 **Pay with UPI on your Android phone without mobile data.**
 MC'pay uses your bank's own offline UPI channels, the UPI 123PAY voice (IVR) service and the USSD service, and wraps them in a simple, modern app. It has no internet permission and no servers. Nothing leaves your phone except the normal phone calls your carrier already carries.
 
